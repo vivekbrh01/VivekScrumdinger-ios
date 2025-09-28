@@ -1,0 +1,7 @@
+{
+  "indentation": {
+    "spaces": 2
+  },
+  "lineBreakBeforeEachArgument": true,
+  "lineLength": 100
+}
